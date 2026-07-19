@@ -1,0 +1,88 @@
+body{
+
+    background:#f5f5f5;
+
+}
+
+.card{
+
+    transition:.3s;
+
+    border:none;
+
+}
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+.card img{
+
+    height:250px;
+
+    object-fit:cover;
+
+}
+.price{
+
+    color:#198754;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.category-chip{
+  font-size: .68rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #0A4A40;
+  background: rgba(15,107,92,.08);
+  border-radius: 999px;
+  padding: .2rem .6rem;
+  display: inline-block;
+}
+
+.detail-price{
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #198754;
+}
+
+.rating-stars{
+  color: #B08D57;
+}
+
+.stock-meter{
+  height: 6px;
+  border-radius: 999px;
+  background: #E4E0D6;
+  overflow: hidden;
+  margin-top: .5rem;
+}
+
+.stock-meter-fill{
+  height: 100%;
+  border-radius: 999px;
+  background: #198754;
+}
+
+.stock-meter-fill.low{
+  background: #B3432B;
+}
+
+.stock-label{
+  font-size: .75rem;
+  color: #6c757d;
+  margin-top: .25rem;
+}
+
+.detail-img-wrap{
+  background: #F0EEE7;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
